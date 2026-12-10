@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>Duo Commander</string>
+	<key>CFBundleDisplayName</key>
+	<string>Duo Commander</string>
+	<key>CFBundleIdentifier</key>
+	<string>dev.yuseshin.duocommander</string>
+	<key>CFBundleExecutable</key>
+	<string>DuoCommander</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIconName</key>
+	<string>AppIcon</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<!-- Shown in the macOS permission prompts. They do not reduce how often
+	     macOS asks, but without them the prompt gives no reason at all, and a
+	     file manager asking for the Desktop with no explanation is the kind of
+	     prompt people deny. -->
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Duo Commander lists and copies files, so it needs access to the folders you browse.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Duo Commander lists and copies files, so it needs access to the folders you browse.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Duo Commander lists and copies files, so it needs access to the folders you browse.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>Duo Commander browses external disks like any other folder.</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>Duo Commander browses network shares like any other folder.</string>
+	<!-- Get Info has no public API, so Finder is asked to open its own
+	     window. Without this key macOS refuses the request outright. -->
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Duo Commander asks Finder to open its Get Info window for the file you picked.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Personal project.</string>
+</dict>
+</plist>
